@@ -1,5 +1,3 @@
-# Milestone 1 Report
-
 ## Introduction
 _(describe the chosen project, what does the system do, where did you find it, why did you select it)_
 ## Migration to CI
