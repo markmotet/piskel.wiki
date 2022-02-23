@@ -1,7 +1,8 @@
 ## Introduction
-_(describe the chosen project, what does the system do, where did you find it, why did you select it)_
+For this Milestone, we opted to implement continuous integration and continuous delivery on Piskel; a JavaScript-based online editor platform for animated sprites & pixel art. Mark found this project in GitHub search while looking for a medium-scope project that had some sort of unit tests that we could utilize. Piskel seemed like the perfect project to work on since it already had unit tests and a build script (Node.js) in place, but was missing the CI component which is exactly what we needed.
 ## Migration to CI
-_(describe which changes you had to make to move it to GitHub CI, which challenges did you encounter and how did you save these challenges.)_
+Since unit tests and a build script already existed in Piskel, the main bulk of our work was to correctly setup GitHub Actions to create a workflow that automatically builds and runs the existing unit tests, along with another workflow later on that sends a message to our discord server when a git push is done to the master branch, or when an issue is created. We did so by setting up the appropriate .yml files under .github/workflows for each workflow. The biggest challenge we encountered was that, after setting up the workflow for unit testing, some tests were failing. After some investigating, we were able to confirm that the failing tests were in the master branch that we forked the project from, so it wasn't an issue in our workflow.
+
 ## Explain the CI workflows you have set up.
 _npm-grunt_\
 This workflow is the build and test workflow for the Piskel app. The build job runs on ubuntu-latest as well as node versions 12, 14, and 16. The build job utilizes the upload-artifact action and the test job requires the build job. The test job runs on ubuntu-latest and windows-2016. The test job uses grunt test. The tests are currently failing due to the Piskel developers not due to the workflow itself.\
@@ -21,3 +22,7 @@ _(describe a log book of all work that team members performed on this project, i
 |Mark    |Set up Discord workflow           |1h    |
 |Joey    |Build / Test workflow             |2h    |
 |Joey    |Build locally/ troubleshoot failing tests  |2h    |
+|Mostafa |Set up npm-grunt.yml |1h    |
+|Mostafa |Test GitHub Projects for tracking |0.5h    |
+|Mostafa |"Introduction" and Migration to CI" in wiki |1h    |
+|Mostafa |Set up logic for wiki images|0.5h    |
