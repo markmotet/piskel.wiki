@@ -14,5 +14,5 @@ _(describe a log book of all work that team members performed on this project, i
 |Mark    |Set up branch protection          |0.5h  |
 |Mark    |Create report template            |0.5h  |
 |Mark    |Set up Discord workflow           |1h    |
-|        |                                  |      |
+|Joey    |Build / Test workflow             |2h    |
 |        |                                  |      |
