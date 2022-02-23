@@ -8,8 +8,11 @@ _(describe a sample scenario with screen shots that shows the CI workflows at wo
 ## Team work log
 _(describe a log book of all work that team members performed on this project, including times and tasks performed.)_
 
-| Person | Task | Time |
-|--------|------|------|
-|        |      |      |
-|        |      |      |
-|        |      |      |
+| Person | Task                             | Time |
+|--------|----------------------------------|------|
+|Mark    |Found suitable repo               |1.5h  |
+|Mark    |Set up branch protection          |0.5h  |
+|Mark    |Create report template            |0.5h  |
+|Mark    |Set up Discord workflow           |1h    |
+|        |                                  |      |
+|        |                                  |      |
