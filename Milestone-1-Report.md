@@ -50,6 +50,7 @@ Once reviewed and approved, we are confident that the new code works and are aut
 |Mark    |Create report template            |0.5h  |
 |Mark    |Set up Discord workflow           |1h    |
 |Mark    |Document Discord workflow         |0.5h  |
+|Mark    |Finished CI change scenario on the wiki |1h  |
 |Joey    |Build / Test workflow             |2h    |
 |Joey    |Build locally/ troubleshoot failing tests  |2h    |
 |Mostafa |Set up npm-grunt.yml |1h    |
