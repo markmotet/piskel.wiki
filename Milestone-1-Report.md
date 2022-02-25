@@ -21,7 +21,25 @@ This workflow automatically sends a message to our group's Discord server whenev
 ![Screenshot 2022-02-24 173532](https://user-images.githubusercontent.com/47171417/155636878-67f83f96-e4f3-4643-bbe1-185b449b3bb0.png)
 
 ## CI Change Scenario
-_(describe a sample scenario with screen shots that shows the CI workflows at work)_
+As an example scenario, Mark uploads and pushes an image to the repo on the CI-demonstration branch.
+
+![A](https://user-images.githubusercontent.com/47171417/155638877-c81330fe-6ce5-4784-91ad-3093f7a1c789.png)
+
+Next, our Discord workflow automatically triggers from the push event, and sends us a message in our Discord server.
+
+![E](https://user-images.githubusercontent.com/47171417/155639008-3406d956-26a1-4844-8e99-2a83a8546452.png)
+
+Mark then submits a pull request to merge Ci-demonstration to the main branch.
+
+![B](https://user-images.githubusercontent.com/47171417/155639061-47b4e1fb-18e8-44f9-9511-009b361f1f6c.png)
+
+The pull request triggers the npm-grunt workflow and automatically builds the app and runs the unit tests.
+
+![D](https://user-images.githubusercontent.com/47171417/155639178-eb762a34-2778-48a4-af34-71fa43c7b5d6.png)
+
+Because of the main branch protection we set up, another collaborator must review the pull request before merging the code. Ideally we would prevent merging the pull request until all the tests pass, but the repo we forked failed the tests from the start.
+
+Once reviewed and approved, we are confident that the new code works and are automatically notified about the changes thanks to our CI set up.
 
 ## Team work log
 
